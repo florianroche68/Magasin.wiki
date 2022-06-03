@@ -1,6 +1,6 @@
 # Projet Magasin
 
-Cette application est créer en C# sur le logiciel Visual Studio. La technologie ADO.NET (ActiveX Data Object avec le framework .NET) est utilisée pour réalisé ce projet. La base de donnée est gérer avec le logiciel SQL Server Management Studio.
+Cette application est créer en C# sur le logiciel Visual Studio. La technologie ADO.NET (ActiveX Data Object avec le framework .NET) est utilisée pour réalisé ce projet. La base de donnée est gérée avec le logiciel SQL Server Management Studio.
 
 * [Affichage de la liste de magasin](https://github.com/florianroche68/Magasin/wiki#affichage-de-la-liste-de-magasin-)
 * [Recherche d'un magasin précis](https://github.com/florianroche68/Magasin/wiki#recherche-dun-magasin-pr%C3%A9cis-)
