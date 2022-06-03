@@ -2,12 +2,12 @@
 
 Cette application est créer en C# sur le logiciel Visual Studio. La technologie ADO.NET (ActiveX Data Object avec le framework .NET) est utilisée pour réalisé ce projet. La base de donnée est gérer avec le logiciel SQL Server Management Studio.
 
-* Affichage de la liste de magasin
-* Recherche d'un magasin précis
-* Création d'un magasin
-* Mise à jour d'un magasin
-* Suppression d'un magasin
-* Base de données
+* [Affichage de la liste de magasin](https://github.com/florianroche68/Magasin/wiki#affichage-de-la-liste-de-magasin-)
+* [Recherche d'un magasin précis](https://github.com/florianroche68/Magasin/wiki#recherche-dun-magasin-pr%C3%A9cis-)
+* [Création d'un magasin](https://github.com/florianroche68/Magasin/wiki#cr%C3%A9ation-dun-magasin-)
+* [Mise à jour d'un magasin](https://github.com/florianroche68/Magasin/wiki#mise-%C3%A0-jour-dun-magasin-)
+* [Suppression d'un magasin](https://github.com/florianroche68/Magasin/wiki#suppression-dun-magasin-)
+* [Base de données](https://github.com/florianroche68/Magasin/wiki#informations-concernant-la-base-de-donn%C3%A9es)
 
 ![appli demarrage](https://user-images.githubusercontent.com/83592070/171762046-4cabfb67-8c5f-4d8c-b8c2-3abc18b75cee.PNG)
 
