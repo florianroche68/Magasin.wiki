@@ -23,7 +23,7 @@ Dans cette application, l'utilisateur peut afficher une liste des magasins prés
 ### Recherche d'un magasin précis :
 Il est possible d'afficher les informations (Localité et Gérant) d'un magasin en renseignant son numéro dans la zone de texte correspondante et en cliquant sur le bouton "Rechercher" : 
 
-![recherche magasin](https://user-images.githubusercontent.com/83592070/171762446-21d69bfc-3dbe-4880-bf79-72001d3435fa.PNG)
+![recherche magasin](https://user-images.githubusercontent.com/83592070/171777172-57e90f40-c003-442b-901d-54057901f28a.PNG)
 
 
 ### Création d'un magasin :
