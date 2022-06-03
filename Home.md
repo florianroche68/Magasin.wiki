@@ -7,7 +7,7 @@ Cette application est créer en C# sur le logiciel Visual Studio. La technologie
 * [Création d'un magasin](https://github.com/florianroche68/Magasin/wiki#cr%C3%A9ation-dun-magasin-)
 * [Mise à jour d'un magasin](https://github.com/florianroche68/Magasin/wiki#mise-%C3%A0-jour-dun-magasin-)
 * [Suppression d'un magasin](https://github.com/florianroche68/Magasin/wiki#suppression-dun-magasin-)
-* [Affichage des détails d'une commande](https://github.com/florianroche68/Magasin/wiki#suppression-dun-magasin-)
+* [Affichage des détails d'une commande](https://github.com/florianroche68/Magasin/wiki#affichage-des-d%C3%A9tails-dune-commande-)
 * [Base de données](https://github.com/florianroche68/Magasin/wiki#informations-concernant-la-base-de-donn%C3%A9es)
 
 ![appli demarrage](https://user-images.githubusercontent.com/83592070/171776650-c11f98b4-da22-46fe-a8b1-f19c4b95da7e.PNG)
