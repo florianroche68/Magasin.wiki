@@ -7,6 +7,7 @@ Cette application est créer en C# sur le logiciel Visual Studio. La technologie
 * Création d'un magasin
 * Mise à jour d'un magasin
 * Suppression d'un magasin
+* Base de données
 
 ![appli demarrage](https://user-images.githubusercontent.com/83592070/171762046-4cabfb67-8c5f-4d8c-b8c2-3abc18b75cee.PNG)
 
@@ -42,3 +43,14 @@ Pour modifié un magasin il suffit de renseigner le numéro du magasin à modifi
 Pour finir, il est possible de supprimer un magasin de la base de données. Pour cela il suffit de renseigner le numéro du magasin en question et cliquer sur le bouton "Supprimer". Une fois la suppression effectuée un message confirme cette opération.
 
 ![suppr success](https://user-images.githubusercontent.com/83592070/171763446-056a2cd8-0d86-49af-bde6-3a10d4113032.PNG)
+
+
+# Informations concernant la base de données
+
+![BDD](https://user-images.githubusercontent.com/83592070/171764977-b85dc30c-0a4e-4e4b-93ef-2e45d5b89ca2.PNG)
+
+La base de données de ce projet est gérée à l'aide du logiciel SQL Server Management Studio. Voici le Modèle Entité-Association ainsi que le Modèle Logique de Donnée : 
+
+![EA](https://user-images.githubusercontent.com/83592070/171765729-ff6052ca-2e2b-40ba-bd00-188eb274dd94.PNG)
+
+![MLD](https://user-images.githubusercontent.com/83592070/171765766-ab6875f7-cb7c-46af-88b0-834cdbd1e5e4.PNG)
