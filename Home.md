@@ -12,6 +12,7 @@ Cette application est créer en C# sur le logiciel Visual Studio. La technologie
 
 ### Affichage de la liste de magasin :
 Dans cette application, l'utilisateur peut afficher une liste des magasins présents dans la base de données en cliquant sur le bouton "Liste des magasins" : 
+
 ![liste magasin](https://user-images.githubusercontent.com/83592070/171762243-54c43358-8801-44df-a384-5cec4b33bca1.PNG)
 
 ### Recherche d'un magasin précis :
