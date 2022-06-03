@@ -23,6 +23,7 @@ Il est possible d'afficher les informations (Localité et Gérant) d'un magasin 
 Pour créer un magasin, il suffit de remplir les zones de textes en renseignant le numéro du nouveau magasin, ainsi que sa localité et son gérant puis cliquer sur le bouton "Créer".
 
 Dans le cas où l'utilisateur ne renseigne pas tous les champs, ou le cas ou un autre magasin porte le numéro renseigné, un message d'erreur apparait : 
+
 ![renseigner tous champs](https://user-images.githubusercontent.com/83592070/171762869-42a5663a-e5ae-4862-8823-040daa8ac9fe.PNG)
 ![error creer id existe deja](https://user-images.githubusercontent.com/83592070/171762884-61bfc50e-7212-4005-980b-0428571e744e.PNG)
 
