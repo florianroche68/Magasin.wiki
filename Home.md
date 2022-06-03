@@ -7,9 +7,11 @@ Cette application est créer en C# sur le logiciel Visual Studio. La technologie
 * [Création d'un magasin](https://github.com/florianroche68/Magasin/wiki#cr%C3%A9ation-dun-magasin-)
 * [Mise à jour d'un magasin](https://github.com/florianroche68/Magasin/wiki#mise-%C3%A0-jour-dun-magasin-)
 * [Suppression d'un magasin](https://github.com/florianroche68/Magasin/wiki#suppression-dun-magasin-)
+* [Affichage des détails d'une commande](https://github.com/florianroche68/Magasin/wiki#suppression-dun-magasin-)
 * [Base de données](https://github.com/florianroche68/Magasin/wiki#informations-concernant-la-base-de-donn%C3%A9es)
 
-![appli demarrage](https://user-images.githubusercontent.com/83592070/171762046-4cabfb67-8c5f-4d8c-b8c2-3abc18b75cee.PNG)
+![appli demarrage](https://user-images.githubusercontent.com/83592070/171776650-c11f98b4-da22-46fe-a8b1-f19c4b95da7e.PNG)
+
 
 
 ### Affichage de la liste de magasin :
@@ -43,6 +45,13 @@ Pour modifié un magasin il suffit de renseigner le numéro du magasin à modifi
 Pour finir, il est possible de supprimer un magasin de la base de données. Pour cela il suffit de renseigner le numéro du magasin en question et cliquer sur le bouton "Supprimer". Une fois la suppression effectuée un message confirme cette opération.
 
 ![suppr success](https://user-images.githubusercontent.com/83592070/171763446-056a2cd8-0d86-49af-bde6-3a10d4113032.PNG)
+
+
+## Affichage des détails d'une commande : 
+
+Il est possible d'afficher les détails d'une commande tout simplement en choisissant la date et l'heure de la commande depuis le menu déroulant en bas de l'application (à côté de "Choisir une commande"):
+
+![detail commande](https://user-images.githubusercontent.com/83592070/171776896-c5d23014-6e5b-4976-a507-8e69a6a4526a.PNG)
 
 
 # Informations concernant la base de données
